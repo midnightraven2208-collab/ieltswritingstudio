@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Writing Studio",
+  "description": "An AI-powered IELTS Writing learning studio to transform ordinary sentences into clear, high-band academic prose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
